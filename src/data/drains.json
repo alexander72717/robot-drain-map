@@ -1,0 +1,6 @@
+[
+  { "id": 1, "lat": 4.711, "lng": -74.072, "estado": "limpio" },
+  { "id": 2, "lat": 4.713, "lng": -74.074, "estado": "mantenimiento" },
+  { "id": 3, "lat": 4.714, "lng": -74.071, "estado": "obstruido" },
+  { "id": 4, "lat": 4.715, "lng": -74.073, "estado": "limpio" }
+]
